@@ -19,7 +19,8 @@ The objective of TravelBharat is to create a simple and informative travel websi
 
 ## 🌍 Website Preview
 
-Screenshots of the website interface and its pages will be added here.
+### Destination Details
+![Destination Details](website.png)
 
 ## 💡 Project Purpose
 
